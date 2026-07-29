@@ -3,6 +3,9 @@
 - BudgetPet allows you to track your expenses, set monthly budgets along saving goals, and ask your friendly manatee any financial questions you may have.
 - Use our budget app in an interactive way to keep your finances in check anywhere you want. Mobile version available!
 
+#Project Demo:
+- https://www.youtube.com/watch?v=anxEwAIJT-M
+
 Technologies used
 - MERN Stack
 - Flutter/Dart
