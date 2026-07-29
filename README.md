@@ -13,8 +13,8 @@ Features
 - Flutter IOS mobile based component allows you to access your account anywhere
 
 Contributors & Roles
-  Khabir, Millani - Database/API (Project Manager)
-  Ayala, Xavier - Frontend
-  Feher, Oliver - React Frontend / JS REST API
-  Penuela Cardenas, Angel - Mobile Frontend
-  Vandenberg, Dylan - Mobile Frontend
+- Khabir, Millani - Database/API (Project Manager)
+- Ayala, Xavier - Frontend
+- Feher, Oliver - React Frontend / JS REST API
+- Penuela Cardenas, Angel - Mobile Frontend
+- Vandenberg, Dylan - Mobile Frontend
